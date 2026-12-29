@@ -1,7 +1,5 @@
 # Azure Monitor & Application Observability
 
-**Status:** Architecture case study and operational runbook · Design only · Not deployed or tested
-
 Cedarline Inventory is a fictional internal inventory application hosted on Windows IIS/.NET virtual machines, with Azure SQL Database behind Private Link. The goal is to detect customer-impacting problems, explain their cause, and restore service without mistaking a healthy server for a healthy application. All examples, application names, queries, thresholds and scenarios are independent portfolio material, not employer or customer information.
 
 ## 1. Service requirements

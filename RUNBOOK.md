@@ -1,6 +1,6 @@
 # Monitoring runbook and validation plan
 
-**Design only.** The following commands, queries, thresholds and results are illustrative, not execution evidence. Use an approved staging environment, synthetic records, and workload-owner authorization before enabling or exercising alerts.
+The following commands, queries and thresholds are illustrative examples. Use an approved staging environment, synthetic records, and workload-owner authorization before enabling or exercising alerts.
 
 ## A. Initial setup and evidence
 
